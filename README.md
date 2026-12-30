@@ -3,9 +3,9 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=hugbot1&label=Profile%20views&color=0e75b6&style=flat" alt="hugbot1" /> </p>
 
-- I’m currently working on [Pingverse](https://github.com/hugbot1/Pingverse)
+- I’m currently working on [2Shop](https://github.com/hugbot1/2Shop)
 
-- I’m currently learning **Vue**
+- I’m currently learning **Nothing Right Now**
 
 - All of my projects are available at [https://handledev.cc/projects](https://handledev.cc/projects)
 
